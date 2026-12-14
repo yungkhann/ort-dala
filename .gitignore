@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data (downloaded or generated; rerun the pipeline to rebuild)
+data/
+outputs/
+
+# Personal learning notes, never committed
+ML_NOTES.md
+
+.DS_Store
+
+# Browser automation screenshots
+.playwright-mcp/
+
+# Design research and before/after captures (local only)
+design/
+graphify-out/

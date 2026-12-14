@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire on the Kazakh steppe, __YEARS__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>__MAPLIBRE_CSS__</style>
+<style>__CSS__</style>
+</head>
+<body>
+
+<header class="opening">
+  <div class="intro">
+    <h1>Fire on the Kazakh steppe, __YEARS__</h1>
+    <p class="dek" id="dek"></p>
+  </div>
+  <div class="map-wrap">
+    <div id="map" class="map" role="region" aria-label="Map of fire detections in Kazakhstan for the selected week"></div>
+    <div class="readout" aria-live="polite"><span class="range" id="date-range"></span> <span class="count" id="date-count"></span></div>
+    <div class="scale" id="scale"></div>
+  </div>
+  <div class="timeline" id="hero-timeline"></div>
+</header>
+
+<main>
+  <div class="lead" id="lead"></div>
+  <div id="findings"></div>
+  <div id="part2"></div>
+  <section class="method" id="method"></section>
+  <footer id="footer"></footer>
+</main>
+
+<div class="tip" id="tip" role="tooltip"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>__MAPLIBRE_JS__</script>
+<script>__APP__</script>
+</body>
+</html>
